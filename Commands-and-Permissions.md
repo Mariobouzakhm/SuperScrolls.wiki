@@ -1,4 +1,4 @@
-* Commands 
+*Commands 
 | Command | Permission | Description | Aliases |
 |---+---+-----|
 | /sscroll | superscrolls.open | Open up the scrolls menu | /scroll |
